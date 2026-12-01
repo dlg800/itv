@@ -1,0 +1,490 @@
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="1" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.253.62:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="2" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.246.63:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="3" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.253.100:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="4" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.246.100:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="5" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.252.115:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="6" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.253.101:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="7" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.245.115:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="8" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.246.101:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="9" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.252.1:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="10" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.251.1:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-chno="11" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000151/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南都市
+http://10.0.0.1:7088/rtp/239.76.252.117:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-chno="12" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000151/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南都市
+http://10.0.0.1:7088/rtp/239.76.253.104:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-chno="13" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000151/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南都市
+http://10.0.0.1:7088/rtp/239.76.245.117:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-chno="14" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000151/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南都市
+http://10.0.0.1:7088/rtp/239.76.246.104:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-chno="15" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000068/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南经视
+http://10.0.0.1:7088/rtp/239.76.252.116:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-chno="16" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000068/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南经视
+http://10.0.0.1:7088/rtp/239.76.253.103:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-chno="17" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000068/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南经视
+http://10.0.0.1:7088/rtp/239.76.245.116:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-chno="18" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000068/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南经视
+http://10.0.0.1:7088/rtp/239.76.251.86:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-chno="19" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000068/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南经视
+http://10.0.0.1:7088/rtp/239.76.246.103:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" tvg-chno="20" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000155/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电视剧
+http://10.0.0.1:7088/rtp/239.76.252.118:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" tvg-chno="21" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000155/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电视剧
+http://10.0.0.1:7088/rtp/239.76.253.108:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" tvg-chno="22" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000155/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电视剧
+http://10.0.0.1:7088/rtp/239.76.245.118:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" tvg-chno="23" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000155/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电视剧
+http://10.0.0.1:7088/rtp/239.76.246.108:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-chno="24" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000216/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电影
+http://10.0.0.1:7088/rtp/239.76.252.119:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-chno="25" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000216/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电影
+http://10.0.0.1:7088/rtp/239.76.253.106:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-chno="26" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000216/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电影
+http://10.0.0.1:7088/rtp/239.76.245.119:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南电影" tvg-name="湖南电影" tvg-chno="27" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000216/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南电影
+http://10.0.0.1:7088/rtp/239.76.246.106:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" tvg-chno="28" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000222/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南爱晚
+http://10.0.0.1:7088/rtp/239.76.252.123:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" tvg-chno="29" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000222/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南爱晚
+http://10.0.0.1:7088/rtp/239.76.253.109:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" tvg-chno="30" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000222/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南爱晚
+http://10.0.0.1:7088/rtp/239.76.245.123:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" tvg-chno="31" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000222/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南爱晚
+http://10.0.0.1:7088/rtp/239.76.246.109:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-chno="32" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000152/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南娱乐
+http://10.0.0.1:7088/rtp/239.76.252.121:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-chno="33" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000152/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南娱乐
+http://10.0.0.1:7088/rtp/239.76.253.105:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-chno="34" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000152/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南娱乐
+http://10.0.0.1:7088/rtp/239.76.245.121:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-chno="35" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000152/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南娱乐
+http://10.0.0.1:7088/rtp/239.76.246.105:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-chno="36" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000153/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南国际
+http://10.0.0.1:7088/rtp/239.76.252.124:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-chno="37" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000153/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南国际
+http://10.0.0.1:7088/rtp/239.76.253.102:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-chno="38" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000153/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南国际
+http://10.0.0.1:7088/rtp/239.76.245.124:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-chno="39" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000153/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南国际
+http://10.0.0.1:7088/rtp/239.76.246.102:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-chno="40" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000153/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南国际
+http://10.0.0.1:7088/rtp/239.76.252.240:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-chno="41" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000156/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰纪实
+http://10.0.0.1:7088/rtp/239.76.252.122:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-chno="42" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000156/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰纪实
+http://10.0.0.1:7088/rtp/239.76.253.110:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-chno="43" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000156/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰纪实
+http://10.0.0.1:7088/rtp/239.76.245.122:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" tvg-chno="44" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000156/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰纪实
+http://10.0.0.1:7088/rtp/239.76.246.110:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-chno="45" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000154/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰卡通
+http://10.0.0.1:7088/rtp/239.76.252.120:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-chno="46" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000154/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰卡通
+http://10.0.0.1:7088/rtp/239.76.253.107:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-chno="47" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000154/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰卡通
+http://10.0.0.1:7088/rtp/239.76.245.120:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-chno="48" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000154/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",金鹰卡通
+http://10.0.0.1:7088/rtp/239.76.246.107:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南教育" tvg-name="湖南教育" tvg-chno="49" group-title="湖南频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000377/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南教育
+http://10.0.0.1:7088/rtp/239.76.252.233:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-chno="50" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000063/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV1
+http://10.0.0.1:7088/rtp/239.76.253.151:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-chno="51" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000063/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV1
+http://10.0.0.1:7088/rtp/239.76.246.151:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-chno="52" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000063/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV1
+http://10.0.0.1:7088/rtp/239.76.251.87:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-chno="53" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000129/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV2
+http://10.0.0.1:7088/rtp/239.76.253.152:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-chno="54" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000129/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV2
+http://10.0.0.1:7088/rtp/239.76.246.152:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-chno="55" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000124/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV3
+http://10.0.0.1:7088/rtp/239.76.253.153:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-chno="56" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000124/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV3
+http://10.0.0.1:7088/rtp/239.76.246.153:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-chno="57" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000204/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV4
+http://10.0.0.1:7088/rtp/239.76.253.154:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-chno="58" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000204/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV4
+http://10.0.0.1:7088/rtp/239.76.246.154:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-chno="59" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000204/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV4
+http://10.0.0.1:7088/rtp/239.76.245.195:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-chno="60" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000125/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5
+http://10.0.0.1:7088/rtp/239.76.254.214:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-chno="61" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000125/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5
+http://10.0.0.1:7088/rtp/239.76.253.155:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-chno="62" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000125/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5
+http://10.0.0.1:7088/rtp/239.76.246.155:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-chno="63" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000125/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5
+http://10.0.0.1:7088/rtp/239.76.247.214:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-chno="64" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000062/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5+
+http://10.0.0.1:7088/rtp/239.76.254.215:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-chno="65" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000062/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5+
+http://10.0.0.1:7088/rtp/239.76.253.168:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-chno="66" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000062/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5+
+http://10.0.0.1:7088/rtp/239.76.247.215:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-chno="67" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000062/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5+
+http://10.0.0.1:7088/rtp/239.76.246.168:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-chno="68" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000062/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV5+
+http://10.0.0.1:7088/rtp/239.76.251.88:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-chno="69" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000126/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV6
+http://10.0.0.1:7088/rtp/239.76.253.156:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-chno="70" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000126/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV6
+http://10.0.0.1:7088/rtp/239.76.246.156:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-chno="71" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000130/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV7
+http://10.0.0.1:7088/rtp/239.76.253.157:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-chno="72" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000130/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV7
+http://10.0.0.1:7088/rtp/239.76.246.157:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-chno="73" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000127/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV8
+http://10.0.0.1:7088/rtp/239.76.253.158:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-chno="74" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000127/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV8
+http://10.0.0.1:7088/rtp/239.76.246.158:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-chno="75" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000131/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV9
+http://10.0.0.1:7088/rtp/239.76.253.159:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-chno="76" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000131/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV9
+http://10.0.0.1:7088/rtp/239.76.246.159:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-chno="77" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000132/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV10
+http://10.0.0.1:7088/rtp/239.76.253.160:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-chno="78" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000132/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV10
+http://10.0.0.1:7088/rtp/239.76.246.160:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-chno="79" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000389/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV11
+http://10.0.0.1:7088/rtp/239.76.252.251:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-chno="80" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000389/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV11
+http://10.0.0.1:7088/rtp/239.76.245.251:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-chno="81" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000133/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV12
+http://10.0.0.1:7088/rtp/239.76.253.162:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-chno="82" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000133/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV12
+http://10.0.0.1:7088/rtp/239.76.246.162:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-chno="83" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000460/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV13
+http://10.0.0.1:7088/rtp/239.76.253.93:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-chno="84" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000460/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV13
+http://10.0.0.1:7088/rtp/239.76.246.93:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-chno="85" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000460/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV13
+http://10.0.0.1:7088/rtp/239.76.251.84:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-chno="86" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000134/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV14
+http://10.0.0.1:7088/rtp/239.76.253.164:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-chno="87" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000134/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV14
+http://10.0.0.1:7088/rtp/239.76.246.164:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-chno="88" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000390/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV15
+http://10.0.0.1:7088/rtp/239.76.252.252:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-chno="89" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000390/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV15
+http://10.0.0.1:7088/rtp/239.76.245.252:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-chno="90" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000508/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV16
+http://10.0.0.1:7088/rtp/239.76.253.230:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-chno="91" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000508/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV16
+http://10.0.0.1:7088/rtp/239.76.254.200:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-chno="92" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000508/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV16
+http://10.0.0.1:7088/rtp/239.76.253.98:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-chno="93" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000508/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV16
+http://10.0.0.1:7088/rtp/239.76.246.98:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-chno="94" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000382/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV17
+http://10.0.0.1:7088/rtp/239.76.252.238:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-chno="95" group-title="央视频道" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000382/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CCTV17
+http://10.0.0.1:7088/rtp/239.76.245.238:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-chno="96" group-title="央视频道",CCTV4K
+http://10.0.0.1:7088/rtp/239.76.247.101:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-chno="97" group-title="央视频道",CCTV4K
+http://10.0.0.1:7088/rtp/239.76.254.101:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-chno="98" group-title="央视频道",CCTV4K
+http://10.0.0.1:7088/rtp/239.76.254.64:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-chno="99" group-title="央视频道",CCTV4K
+http://10.0.0.1:7088/rtp/239.76.247.64:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="100" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.253.62:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="101" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.246.63:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="102" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.253.100:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="103" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.246.100:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="104" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.252.115:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="105" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.253.101:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="106" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.245.115:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="107" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.246.101:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="108" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.252.1:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-chno="109" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000219/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖南卫视
+http://10.0.0.1:7088/rtp/239.76.251.1:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-chno="110" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000069/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东方卫视
+http://10.0.0.1:7088/rtp/239.76.254.224:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-chno="111" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000069/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东方卫视
+http://10.0.0.1:7088/rtp/239.76.247.225:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-chno="112" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000069/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东方卫视
+http://10.0.0.1:7088/rtp/239.76.254.226:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-chno="113" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000069/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东方卫视
+http://10.0.0.1:7088/rtp/239.76.247.227:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-chno="114" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000069/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东方卫视
+http://10.0.0.1:7088/rtp/239.76.253.186:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-chno="115" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000069/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东方卫视
+http://10.0.0.1:7088/rtp/239.76.246.186:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="116" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.253.224:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="117" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.254.216:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="118" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.247.217:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="119" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.254.218:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="120" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.247.219:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="121" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.253.181:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-chno="122" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000070/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江苏卫视
+http://10.0.0.1:7088/rtp/239.76.246.181:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-chno="123" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000064/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",浙江卫视
+http://10.0.0.1:7088/rtp/239.76.254.220:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-chno="124" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000064/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",浙江卫视
+http://10.0.0.1:7088/rtp/239.76.247.221:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-chno="125" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000064/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",浙江卫视
+http://10.0.0.1:7088/rtp/239.76.254.222:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-chno="126" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000064/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",浙江卫视
+http://10.0.0.1:7088/rtp/239.76.247.223:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-chno="127" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000064/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",浙江卫视
+http://10.0.0.1:7088/rtp/239.76.253.182:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-chno="128" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000064/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",浙江卫视
+http://10.0.0.1:7088/rtp/239.76.246.182:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-chno="129" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000640/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",北京卫视
+http://10.0.0.1:7088/rtp/239.76.253.246:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-chno="130" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000640/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",北京卫视
+http://10.0.0.1:7088/rtp/239.76.246.246:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-chno="131" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000640/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",北京卫视
+http://10.0.0.1:7088/rtp/239.76.253.150:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-chno="132" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000640/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",北京卫视
+http://10.0.0.1:7088/rtp/239.76.246.150:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-chno="133" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000640/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",北京卫视
+http://10.0.0.1:7088/rtp/239.76.253.184:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-chno="134" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000640/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",北京卫视
+http://10.0.0.1:7088/rtp/239.76.246.184:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-chno="135" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000458/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",四川卫视
+http://10.0.0.1:7088/rtp/239.76.254.232:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-chno="136" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000458/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",四川卫视
+http://10.0.0.1:7088/rtp/239.76.247.233:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-chno="137" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000458/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",四川卫视
+http://10.0.0.1:7088/rtp/239.76.254.234:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-chno="138" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000458/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",四川卫视
+http://10.0.0.1:7088/rtp/239.76.247.235:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-chno="139" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000458/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",四川卫视
+http://10.0.0.1:7088/rtp/239.76.253.91:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-chno="140" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000458/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",四川卫视
+http://10.0.0.1:7088/rtp/239.76.246.91:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-chno="141" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000071/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山东卫视
+http://10.0.0.1:7088/rtp/239.76.254.228:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-chno="142" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000071/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山东卫视
+http://10.0.0.1:7088/rtp/239.76.247.229:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-chno="143" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000071/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山东卫视
+http://10.0.0.1:7088/rtp/239.76.254.230:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-chno="144" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000071/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山东卫视
+http://10.0.0.1:7088/rtp/239.76.247.231:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-chno="145" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000071/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山东卫视
+http://10.0.0.1:7088/rtp/239.76.253.195:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-chno="146" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000071/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山东卫视
+http://10.0.0.1:7088/rtp/239.76.246.195:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-chno="147" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广东卫视
+http://10.0.0.1:7088/rtp/239.76.247.138:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-chno="148" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广东卫视
+http://10.0.0.1:7088/rtp/239.76.255.126:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-chno="149" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广东卫视
+http://10.0.0.1:7088/rtp/239.76.254.139:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-chno="150" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广东卫视
+http://10.0.0.1:7088/rtp/239.76.247.139:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-chno="151" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广东卫视
+http://10.0.0.1:7088/rtp/239.76.252.189:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-chno="152" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000658/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广东卫视
+http://10.0.0.1:7088/rtp/239.76.245.189:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="153" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.247.136:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="154" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.255.125:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="155" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.254.137:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="156" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.247.137:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="157" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.253.188:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="158" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.246.188:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-chno="159" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000066/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",深圳卫视
+http://10.0.0.1:7088/rtp/239.76.251.94:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-chno="160" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000345/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",安徽卫视
+http://10.0.0.1:7088/rtp/239.76.252.196:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-chno="161" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000345/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",安徽卫视
+http://10.0.0.1:7088/rtp/239.76.245.196:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-chno="162" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000336/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东南卫视
+http://10.0.0.1:7088/rtp/239.76.252.190:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-chno="163" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000336/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",东南卫视
+http://10.0.0.1:7088/rtp/239.76.245.190:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-chno="164" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000477/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",海南卫视
+http://10.0.0.1:7088/rtp/239.76.253.203:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-chno="165" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000477/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",海南卫视
+http://10.0.0.1:7088/rtp/239.76.246.203:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-chno="166" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000375/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",厦门卫视
+http://10.0.0.1:7088/rtp/239.76.252.231:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-chno="167" group-title="全国卫视",吉林卫视
+http://10.0.0.1:7088/rtp/239.76.253.201:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-chno="168" group-title="全国卫视",吉林卫视
+http://10.0.0.1:7088/rtp/239.76.246.201:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-chno="169" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000123/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",天津卫视
+http://10.0.0.1:7088/rtp/239.76.253.185:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-chno="170" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000123/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",天津卫视
+http://10.0.0.1:7088/rtp/239.76.246.185:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-chno="171" group-title="全国卫视",宁夏卫视
+http://10.0.0.1:7088/rtp/239.76.252.107:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-chno="172" group-title="全国卫视",宁夏卫视
+http://10.0.0.1:7088/rtp/239.76.245.107:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-chno="173" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000111/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山西卫视
+http://10.0.0.1:7088/rtp/239.76.252.105:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-chno="174" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000111/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山西卫视
+http://10.0.0.1:7088/rtp/239.76.245.105:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-chno="175" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000111/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",山西卫视
+http://10.0.0.1:7088/rtp/239.76.251.63:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-chno="176" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000512/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广西卫视
+http://10.0.0.1:7088/rtp/239.76.254.54:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-chno="177" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000512/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",广西卫视
+http://10.0.0.1:7088/rtp/239.76.247.54:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-chno="178" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000554/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",延边卫视
+http://10.0.0.1:7088/rtp/239.76.254.112:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-chno="179" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000116/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",新疆卫视
+http://10.0.0.1:7088/rtp/239.76.252.109:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-chno="180" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000116/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",新疆卫视
+http://10.0.0.1:7088/rtp/239.76.245.109:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-chno="181" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000513/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",云南卫视
+http://10.0.0.1:7088/rtp/239.76.254.60:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-chno="182" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000513/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",云南卫视
+http://10.0.0.1:7088/rtp/239.76.247.60:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-chno="183" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000356/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江西卫视
+http://10.0.0.1:7088/rtp/239.76.252.225:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-chno="184" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000356/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",江西卫视
+http://10.0.0.1:7088/rtp/239.76.245.225:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-chno="185" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000348/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",河北卫视
+http://10.0.0.1:7088/rtp/239.76.252.199:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-chno="186" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000348/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",河北卫视
+http://10.0.0.1:7088/rtp/239.76.245.199:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-chno="187" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000476/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",河南卫视
+http://10.0.0.1:7088/rtp/239.76.253.202:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-chno="188" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000476/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",河南卫视
+http://10.0.0.1:7088/rtp/239.76.246.202:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-chno="189" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000159/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖北卫视
+http://10.0.0.1:7088/rtp/239.76.253.193:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-chno="190" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000159/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",湖北卫视
+http://10.0.0.1:7088/rtp/239.76.246.193:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-chno="191" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000461/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",甘肃卫视
+http://10.0.0.1:7088/rtp/239.76.253.94:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-chno="192" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000461/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",甘肃卫视
+http://10.0.0.1:7088/rtp/239.76.246.94:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-chno="193" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000117/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",西藏卫视
+http://10.0.0.1:7088/rtp/239.76.252.108:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-chno="194" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000117/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",西藏卫视
+http://10.0.0.1:7088/rtp/239.76.245.108:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-chno="195" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000347/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",贵州卫视
+http://10.0.0.1:7088/rtp/239.76.252.198:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-chno="196" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000347/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",贵州卫视
+http://10.0.0.1:7088/rtp/239.76.245.198:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-chno="197" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000346/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",辽宁卫视
+http://10.0.0.1:7088/rtp/239.76.252.197:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-chno="198" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000346/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",辽宁卫视
+http://10.0.0.1:7088/rtp/239.76.245.197:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-chno="199" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000459/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",重庆卫视
+http://10.0.0.1:7088/rtp/239.76.253.92:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-chno="200" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000459/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",重庆卫视
+http://10.0.0.1:7088/rtp/239.76.246.92:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-chno="201" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000514/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",陕西卫视
+http://10.0.0.1:7088/rtp/239.76.254.76:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-chno="202" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000514/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",陕西卫视
+http://10.0.0.1:7088/rtp/239.76.247.76:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-chno="203" group-title="全国卫视",青海卫视
+http://10.0.0.1:7088/rtp/239.76.254.132:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-chno="204" group-title="全国卫视",青海卫视
+http://10.0.0.1:7088/rtp/239.76.247.132:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-chno="205" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000396/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",三沙卫视
+http://10.0.0.1:7088/rtp/239.76.253.74:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-chno="206" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000396/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",三沙卫视
+http://10.0.0.1:7088/rtp/239.76.246.74:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-chno="207" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000376/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",兵团卫视
+http://10.0.0.1:7088/rtp/239.76.252.232:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-chno="208" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000376/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",兵团卫视
+http://10.0.0.1:7088/rtp/239.76.245.232:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-chno="209" group-title="全国卫视",黑龙江卫视
+http://10.0.0.1:7088/rtp/239.76.253.200:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-chno="210" group-title="全国卫视",黑龙江卫视
+http://10.0.0.1:7088/rtp/239.76.246.200:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-chno="211" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000107/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",内蒙古卫视
+http://10.0.0.1:7088/rtp/239.76.252.106:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-chno="212" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000107/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",内蒙古卫视
+http://10.0.0.1:7088/rtp/239.76.245.106:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-chno="213" group-title="全国卫视" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000107/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",内蒙古卫视
+http://10.0.0.1:7088/rtp/239.76.251.64:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-chno="214" group-title="全国卫视",凤凰中文
+http://10.0.0.1:7088/rtp/239.76.253.135:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-chno="215" group-title="全国卫视",凤凰中文
+http://10.0.0.1:7088/rtp/239.76.246.135:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-chno="216" group-title="全国卫视",凤凰资讯
+http://10.0.0.1:7088/rtp/239.76.253.134:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-chno="217" group-title="全国卫视",凤凰资讯
+http://10.0.0.1:7088/rtp/239.76.246.134:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="电视指南" tvg-name="电视指南" tvg-chno="218" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000527/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",电视指南
+http://10.0.0.1:7088/rtp/239.76.254.61:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="家庭影院" tvg-name="家庭影院" tvg-chno="219" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000384/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CHC家庭影院
+http://10.0.0.1:7088/rtp/239.76.252.241:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="家庭影院" tvg-name="家庭影院" tvg-chno="220" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000384/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CHC家庭影院
+http://10.0.0.1:7088/rtp/239.76.245.241:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="影迷电影" tvg-name="影迷电影" tvg-chno="221" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000385/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CHC影迷电影
+http://10.0.0.1:7088/rtp/239.76.252.242:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="影迷电影" tvg-name="影迷电影" tvg-chno="222" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000385/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CHC影迷电影
+http://10.0.0.1:7088/rtp/239.76.245.242:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="动作电影" tvg-name="动作电影" tvg-chno="223" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000386/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CHC动作电影
+http://10.0.0.1:7088/rtp/239.76.252.243:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="动作电影" tvg-name="动作电影" tvg-chno="224" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000386/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",CHC动作电影
+http://10.0.0.1:7088/rtp/239.76.245.243:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-chno="225" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000577/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",多彩文体
+http://10.0.0.1:7088/rtp/239.76.254.66:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-chno="226" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000585/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",都市剧场
+http://10.0.0.1:7088/rtp/239.76.254.74:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-chno="227" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000585/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",都市剧场
+http://10.0.0.1:7088/rtp/239.76.247.74:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-chno="228" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000517/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",第一剧场
+http://10.0.0.1:7088/rtp/239.76.254.49:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="第一剧场" tvg-name="第一剧场" tvg-chno="229" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000517/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",第一剧场
+http://10.0.0.1:7088/rtp/239.76.247.49:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-chno="230" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000518/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",风云剧场
+http://10.0.0.1:7088/rtp/239.76.254.50:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="风云剧场" tvg-name="风云剧场" tvg-chno="231" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000518/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",风云剧场
+http://10.0.0.1:7088/rtp/239.76.247.50:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-chno="232" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000521/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",怀旧剧场
+http://10.0.0.1:7088/rtp/239.76.254.53:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="怀旧剧场" tvg-name="怀旧剧场" tvg-chno="233" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000521/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",怀旧剧场
+http://10.0.0.1:7088/rtp/239.76.247.53:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" tvg-chno="234" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000524/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",世界地理
+http://10.0.0.1:7088/rtp/239.76.254.57:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-chno="235" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000519/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",风云音乐
+http://10.0.0.1:7088/rtp/239.76.254.51:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" tvg-chno="236" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000519/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",风云音乐
+http://10.0.0.1:7088/rtp/239.76.247.51:1234?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="兵器科技" tvg-name="兵器科技" tvg-chno="237" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000526/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",兵器科技
+http://10.0.0.1:7088/rtp/239.76.254.59:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="央视台球" tvg-name="央视台球" tvg-chno="238" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000525/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",央视台球
+http://10.0.0.1:7088/rtp/239.76.254.58:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="风云足球" tvg-name="风云足球" tvg-chno="239" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000520/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",风云足球
+http://10.0.0.1:7088/rtp/239.76.254.52:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="高尔夫网球" tvg-name="高尔夫网球" tvg-chno="240" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000528/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",高尔夫网球
+http://10.0.0.1:7088/rtp/239.76.254.62:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="女性时尚" tvg-name="女性时尚" tvg-chno="241" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000522/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",女性时尚
+http://10.0.0.1:7088/rtp/239.76.254.55:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="央视文化精品" tvg-name="央视文化精品" tvg-chno="242" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000523/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",央视文化精品
+http://10.0.0.1:7088/rtp/239.76.254.56:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="卫生健康" tvg-name="卫生健康" tvg-chno="243" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000641/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",卫生健康
+http://10.0.0.1:7088/rtp/239.76.253.247:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="老故事" tvg-name="老故事" tvg-chno="244" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000398/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",老故事
+http://10.0.0.1:7088/rtp/239.76.253.76:9000?fcc=124.232.149.47:15970
+#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" tvg-chno="245" group-title="影音娱乐" catchup="default" catchup-source="http://10.0.0.1:7088/http/124.232.231.172:8089/000000002000/201500000561/index.m3u8?starttime={utc:YmdHMS}&endtime={utcend:YmdHMS}",中学生
+http://10.0.0.1:7088/rtp/239.76.254.27:9000?fcc=124.232.149.47:15970
