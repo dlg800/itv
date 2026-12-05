@@ -1,1 +1,15 @@
-
+{
+  "sites": [
+    {
+      "key": "HuangGuo",
+      "name": "黄果短剧",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/dlg800/itv/refs/heads/main/%E9%BB%84%E6%9E%9C.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "ext": ""
+    }
+  ]
+}
